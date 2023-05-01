@@ -1,4 +1,4 @@
-### Everyone who has contributed to the packages' development in any manner.
+### Here, you can find everyone who has contributed to the packages' development in some way.
 
 **Areng** - Helped with the (now removed) physics obliteration field and the Reflection gel fixer.
 
