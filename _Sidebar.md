@@ -1,1 +1,5 @@
-test
+* [Home](https://github.com/AxoLabs/BEE2-Axos-Packages/wiki)
+
+***
+* [Credits](https://github.com/AxoLabs/BEE2-Axos-Packages/wiki/Credits)
+* [Contributing guidelines](https://github.com/AxoLabs/BEE2-Axos-Packages/blob/main/docs/CONTRIBUTING.md)
