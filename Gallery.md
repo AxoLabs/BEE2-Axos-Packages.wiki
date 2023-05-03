@@ -10,4 +10,5 @@
 ![hybrid_style_5](https://user-images.githubusercontent.com/125143965/235452097-88230b9f-5392-477d-ba64-a704b88520f4.png)
 *The first iteration of cube dropper gel droppers*
 ![cube_dropper_gel_dropper_prototype](https://user-images.githubusercontent.com/125143965/235452659-af952943-8042-447d-82d1-9252aab12224.png)
-
+*Schrödinger's cubes alongside some geometry items*
+![schrodinger's_cubes_and_geometry](https://user-images.githubusercontent.com/125143965/235432974-71fce47e-cc7b-47ed-a023-f11755958695.png)
