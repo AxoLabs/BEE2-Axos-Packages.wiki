@@ -1,1 +1,20 @@
-[Work in progress]
+# Work in progress, subject to change.
+This page contains a detailed explanation of how the reimplementation of Schrödinger's cubes in this package works, and how it differs from the ones cut from the base game.
+## A list of what each item property they have does
+|Item property|Unchecked|Checked|Notes|
+|-|-|-|-|
+|`Start reversed`|The cube is a 'catcher' cube.|The cube is an 'emitter' cube.|More info on those can be found below.|
+|`Start enabled`|The dropper requires an input to activate it to dispense a cube.|A cube will be automatically dropped upon loading the map.|
+|`Start active`|The dropper will not automatically deliver a new cube should the present one be destroyed.|Should the cube be destroyed, the dropper will  automatically dispense a new one.|Disabling this on catcher cube droppers and allowing the player to rapidly re-trigger the dropper can yield strange results. This will be fixed in the foreseeable future.|
+- **Cube type** allows you to link catcher cubes and emitter cubes together - Catcher cubes will activate all emitter cubes with the same cube type. As an example, a catcher cube with the cube type set to companion will activate all emitter cubes with the cube type set to companion.
+## Catcher cubes and emitter cubes
+
+## How they differ from the base game ones
+|Base Portal 2|My reimplementation|
+|-|-|
+|||
+|||
+|||
+|||
+|||
+ 
