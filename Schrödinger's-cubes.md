@@ -12,9 +12,7 @@ This page contains a detailed explanation of how the reimplementation of Schröd
 ## How they differ from the base game ones
 |Base Portal 2|My reimplementation|
 |-|-|
-|||
-|||
-|||
-|||
-|||
- 
+|Fizzling one will fizzle the other as well.|Fizzling one will have no effect on the other.|
+|Covering one in gel will cover the other in gel as well.|Covering one in gel will not affect the other cube.|
+|It doesn't matter which cube the laser will hit, it'll come out of the other.|They are split into the aforementioned catcher and emitter cubes.|
+|Can't be linked (confirm)|Can be linked to a certain extent.|
