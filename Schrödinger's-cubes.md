@@ -13,7 +13,7 @@ Due to some limitations, this reimplementation of Schrödinger's cubes is split 
 - **Emitter cubes** are the ones the laser goes out of. When activated by any catcher cube with a corresponding cube type, they'll begin emitting a laser. They are noticeably less dark that catcher cubes.
 
 In order to make it possible to distinguish between sets of linked Schrödinger's cubes, depending on what the **cube type** is set to, a part of the cube gets tinted. Linked cubes will have corresponding colors.
-|Cube type|Color|
+|Cube type|Colour|
 |-|-|
 |Weighted|Red|
 |Companion|Green|
