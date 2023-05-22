@@ -1,4 +1,3 @@
-# Work in progress, subject to change.
 This page contains a detailed explanation of how the reimplementation of Schrödinger's cubes in this package works, and how it differs from the ones cut from the base game.
 ## A list of what each item property they have does
 |Item property|Unchecked|Checked|Notes|
