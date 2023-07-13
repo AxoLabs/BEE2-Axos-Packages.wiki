@@ -4,4 +4,4 @@ Enhanced surface markers are a fixed and expanded version of the default surface
 - **Start reversed** changes how the item will behave. If the option is unchecked, it will force a specific tile pattern on the surface it has been placed on. If checked, it will instead apply a specific texture to the surface it has been placed on.
 - **Cube type** allows you to cycle between the textures and tile configurations for this item to apply.
 ## A spreadsheet of all the textures and tile patterns this item can force and under what conditions
-![enhanced_surface_markers](https://github.com/AxoLabs/BEE2-Axos-Packages/assets/125143965/5e0f7947-7994-4cc4-b087-e611065631a7)
+![enhanced_surface_markers_2](https://github.com/AxoLabs/BEE2-Axos-Packages/assets/125143965/acb9bfb6-b1f8-4af1-aef6-7a098be2ae05)
