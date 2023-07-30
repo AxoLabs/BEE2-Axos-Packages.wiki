@@ -9,7 +9,7 @@ This page contains a detailed explanation of how the reimplementation of Schröd
 ## Catcher cubes and emitter cubes
 Due to some limitations, this reimplementation of Schrödinger's cubes is split into 'catcher' and 'emitter' cubes.
 - **Catcher cubes** are the ones the laser goes into - After a laser hits them, they'll activate all emitter cubes with a corresponding cube type in the map. They are noticeably darker than emitter cubes.
-- **Emitter cubes** are the ones the laser goes out of. When activated by any catcher cube with a corresponding cube type, they'll begin emitting a laser. They are noticeably less dark that catcher cubes. They can also be used as a standard reflector cube.
+- **Emitter cubes** are the ones the laser goes out of. When activated by any catcher cube with a corresponding cube type, they'll begin emitting a laser. They are noticeably less dark that catcher cubes. In version prior to 1.9, they could also be used as a standard reflector cube.
 
 In order to make it possible to distinguish between sets of linked Schrödinger's cubes, depending on what the **cube type** is set to, a part of the cube gets tinted. Linked cubes will have corresponding colors.
 |Cube type|Colour|
@@ -26,4 +26,4 @@ In order to make it possible to distinguish between sets of linked Schrödinger'
 |Covering one in gel will cover the other in gel as well.|Covering one in gel will not affect the other cube.|
 |It doesn't matter which cube the laser will hit, it'll come out of the other.|They are split into the aforementioned catcher and emitter cubes.|
 |Can't be linked.|Can be linked to a certain extent.|
-|Can't reflect lasers.|Emitter cubes can reflect lasers.|
+|Can't reflect lasers.|Prior to 1.9, emitter cubes could reflect lasers.|
