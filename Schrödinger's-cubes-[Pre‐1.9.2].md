@@ -1,3 +1,4 @@
+## Please note: This page pertains documentation regarding an outdated version of the package. This documentation does NOT apply to Schrödinger's cubes in versions 1.9.2 and after. If you are still using an older version of the package, it is highly recommended that you update to a newer version.
 This page contains a detailed explanation of how the reimplementation of Schrödinger's cubes in this package works, and how it differs from the ones cut from the base game.
 ## A list of what each item property they have does
 |Item property|Unchecked|Checked|Notes|
